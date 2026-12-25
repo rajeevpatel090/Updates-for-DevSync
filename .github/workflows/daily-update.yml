@@ -19,9 +19,9 @@ jobs:
       - name: Setup Git
         run: |
           git config user.name "github-actions"
-          git config user.email "23f3002112@ds.study.iitm.ac.in"
+          git config user.email "rp1282099@gmail.com"
 
-      - name: Daily commit from 23f3002112@ds.study.iitm.ac.in
+      - name: Daily commit from rp1282099@gmail.com
         run: |
           echo "Last updated on $(date -u)" >> daily-log.txt
           git add daily-log.txt
